@@ -1,112 +1,325 @@
-FemDigiNomics Portfolio Project
-Data Pipeline: Excel → Python → SQL → Power BI
-📋 Project Overview
-This portfolio project demonstrates a complete end-to-end data pipeline for the FemDigiNomics Women's Financial Inclusion Program. The project addresses a critical gap in traditional credit scoring models that often overlook the impact of care responsibilities, health shocks, and digital access on women's financial resilience.
+# 📊 FemDigiNomics Portfolio Project
+### End-to-End Data Analytics Pipeline for Women's Financial Inclusion
 
-The Core Problem: Conventional financial assessment models fail to capture the complex realities of women's lives, including unpaid care work, health-related financial burdens, informal economic activities, and limited digital access. This leads to financial products and lending decisions that inadequately address women's needs.
+**Data Pipeline:** Excel → Python → MySQL → Power BI
 
-🎯 Research Framework
-1. The Problem Statement
-Despite increasing efforts to promote financial inclusion across Africa, many low-income women continue to face barriers to accessing affordable financial services, expanding their enterprises, and achieving economic resilience. There is a significant shortage of community-generated, gender-responsive data that accurately reflects women's lived experiences, resulting in financial products, lending decisions, and public policies that inadequately address women's needs.
+---
 
-2. Core Research Objective
-To identify the key drivers of financial exclusion among low-income women in Kenya by quantifying the impact of health shocks, care burdens, and digital access on lending readiness, and to propose evidence-based recommendations for the FemDigiNomics Women's Financial Inclusion and Lending Readiness Scorecard.
+## 📋 Project Overview
 
-3. Research Questions & Key Findings
-Theme 1: The Invisible Economy – Health Shocks and Financial Vulnerability
-RQ1: To what extent do health shocks influence women's debt-to-income ratio and lending readiness?
+This portfolio project demonstrates a complete end-to-end data analytics pipeline developed for the **FemDigiNomics Women's Financial Inclusion Program**.
 
-Key Finding: Health shocks do not dramatically lower lending readiness scores on their own, but they compound financial vulnerability through lower income, higher care burdens, and increased debt-to-income strain. The Vulnerability Index — combining debt, income, and health — better captures the full financial reality of women.
+The project investigates how **health shocks**, **unpaid care work**, and **digital inclusion** influence women's financial resilience and lending readiness in Kenya.
 
-RQ2: How do household medical expenditures affect women's savings behaviour and access to credit?
+Traditional credit scoring models often overlook structural barriers faced by women. This project develops new composite indicators that better capture women's financial realities and demonstrates how data analytics can support evidence-based lending decisions.
 
-Key Finding: Healthcare costs affect 64% of women, and those with high medical expenses have a 72% higher vulnerability index and 4.8% lower lending readiness. Savings rates remain high across all groups — suggesting that women prioritize savings as a survival strategy, even when facing medical burdens.
+---
 
-Theme 2: The Care Penalty – Unpaid Care Work and Economic Exclusion
-RQ3: How does the burden of unpaid care work influence household income and business performance?
+# 📊 Power BI Dashboard
 
-Key Finding: Care burden creates a devastating economic penalty. Women with very high care burdens earn 44% less, have 31% lower business profits, and have 20% lower lending readiness than women with low care burdens.
+## Dashboard Page 1 – Executive Overview
 
-RQ4: Are women with higher unpaid care burdens less likely to be classified as lending ready?
+![Dashboard Page 1](FEMI%20final%201.PNG)
 
-Key Finding: Women with very high care burdens are 58% less likely to be classified as 'lending ready' than women with low care burdens. This is not because they are bad borrowers — it is because conventional lending models ignore the economic value of care work.
+---
 
-Theme 3: Digital Divide – Digital Inclusion and Financial Empowerment
-RQ5: Does digital financial inclusion predict higher savings behaviour and lending readiness?
+## Dashboard Page 2 – Research Insights
 
-Key Finding: Women with mobile money earn 12% more, but their savings and lending readiness are unchanged from non-users. Access to digital financial services does not automatically lead to financial inclusion — products must be designed for women's actual economic lives.
+![Dashboard Page 2](femi%20final%202.PNG)
 
-RQ6: How does internet accessibility influence business income and financial literacy?
+---
 
-Key Finding: Women with daily internet access earn 13.5% more, have 20% higher profits, and have 29% higher financial literacy than those without access. However, this does not translate into higher lending readiness — revealing a critical gap between digital literacy and creditworthiness.
+## Dashboard Page 3 – Geographic & Digital Inclusion Analysis
 
-Theme 4: Women's Financial Resilience Index
-RQ7: Can a multidimensional Women's Financial Resilience Index better predict lending readiness than household income alone?
+![Dashboard Page 3](femi%20final%203.PNG)
 
-Key Finding: Women with high resilience are 4.4 times more likely to be classified as lending ready than women with low resilience (57.43% vs 12.94%). The index outperforms income alone as a predictor of creditworthiness because it captures structural barriers that conventional models ignore.
+---
 
-🧪 Research Hypotheses
-Hypothesis	Statement	Status
-H₁	Women who experience health-related financial shocks will have significantly lower lending readiness scores	✅ Supported
-H₂	Women with higher Care Burden Scores are significantly more likely to be classified as Not Lending Ready, irrespective of household income	✅ Supported
-H₃	Women with higher levels of digital financial inclusion will exhibit significantly higher savings and lending readiness scores	❌ Partially Supported (higher income, but not savings/readiness)
-H₄	The Women's Financial Vulnerability Index will be a stronger predictor of lending readiness than household income alone	✅ Supported
-H₅	The Digital Capability Score will be positively associated with business income and overall financial literacy	✅ Supported
-🛠️ Technical Implementation
-Data Pipeline Architecture
-text
-Excel/CSV → Python (Pandas) → MySQL → Power BI
-Pipeline Steps
-📥 Data Loading – Import Master_Analytical_Table.csv (5,000 women respondents)
+# 🎯 Research Framework
 
-🔍 Data Profiling – Identify data types, missing values, and duplicates
+## Problem Statement
 
-🧹 Data Cleaning – Handle impossible values (-5), standardize text fields, fix typos
+Despite growing efforts to improve financial inclusion across Africa, many low-income women continue to face barriers to accessing affordable financial services, expanding businesses, and building financial resilience.
 
-🔢 Feature Engineering – Create composite indices:
+Conventional lending models fail to account for:
 
-Vulnerability Index – Debt/Income ratio adjusted for health shocks
+- Unpaid care work
+- Health-related financial shocks
+- Informal income
+- Digital exclusion
 
-Care Burden Score – Quantifies unpaid care responsibilities
+As a result, many women are incorrectly classified as high-risk borrowers.
 
-Digital Capability Score – Combines mobile money use + digital literacy
+---
 
-💾 Export to MySQL – Clean data stored in fem_diginomics.women_data
+## Research Objective
 
-📊 SQL Analysis – 8 analytical queries addressing all research questions
+To identify the major drivers of financial exclusion among low-income women by quantifying the impact of health shocks, unpaid care work, and digital access on lending readiness.
 
-📈 Power BI – Visual dashboard (not included in this repo)
+---
 
-📁 Repository Structure
-text
+# ❓Research Questions
+
+## Theme 1 — Health Shocks & Financial Vulnerability
+
+### RQ1
+To what extent do health shocks influence women's debt-to-income ratio and lending readiness?
+
+**Finding**
+
+Health shocks increase financial vulnerability primarily through higher debt burdens and reduced income rather than directly lowering lending readiness.
+
+---
+
+### RQ2
+
+How do medical expenditures affect savings behaviour and access to credit?
+
+**Finding**
+
+Women experiencing high medical expenses recorded:
+
+- 72% higher vulnerability
+- Lower lending readiness
+- Similar savings behaviour, indicating savings are treated as a survival mechanism.
+
+---
+
+## Theme 2 — Care Burden
+
+### RQ3
+
+How does unpaid care work influence income and business performance?
+
+**Finding**
+
+Women with very high care burdens experienced:
+
+- 44% lower income
+- 31% lower business profit
+- 20% lower lending readiness
+
+---
+
+### RQ4
+
+Are women with higher care burdens less likely to become lending ready?
+
+**Finding**
+
+Women with very high care burdens were **58% less likely** to be classified as lending ready.
+
+---
+
+## Theme 3 — Digital Inclusion
+
+### RQ5
+
+Does digital financial inclusion improve savings and lending readiness?
+
+**Finding**
+
+Mobile money users earned more income but showed little improvement in savings behaviour or lending readiness.
+
+---
+
+### RQ6
+
+Does internet accessibility improve business performance?
+
+**Finding**
+
+Daily internet users recorded:
+
+- 13.5% higher income
+- 20% higher profits
+- 29% higher financial literacy
+
+---
+
+## Theme 4 — Women's Financial Resilience Index
+
+### RQ7
+
+Can a multidimensional resilience index outperform household income?
+
+**Finding**
+
+Highly resilient women were **4.4 times more likely** to be lending ready than women with low resilience.
+
+---
+
+# 🧪 Research Hypotheses
+
+| Hypothesis | Status |
+|------------|--------|
+| Health shocks reduce lending readiness | ✅ Supported |
+| Higher care burden reduces lending readiness | ✅ Supported |
+| Digital inclusion improves savings and lending readiness | ⚠️ Partially Supported |
+| Vulnerability Index predicts lending readiness better than income | ✅ Supported |
+| Digital Capability improves business income and literacy | ✅ Supported |
+
+---
+
+# ⚙️ Data Pipeline
+
+```
+Excel / CSV
+      │
+      ▼
+Python (Pandas)
+      │
+      ▼
+Feature Engineering
+      │
+      ▼
+MySQL
+      │
+      ▼
+Power BI Dashboard
+```
+
+---
+
+# 🛠 Project Workflow
+
+- Load raw survey data
+- Profile variables
+- Handle missing values
+- Remove impossible values
+- Standardize categorical variables
+- Engineer composite indices
+- Export clean data to MySQL
+- Perform SQL analysis
+- Develop Power BI dashboard
+
+---
+
+# 📈 Feature Engineering
+
+## Vulnerability Index
+
+Measures financial vulnerability using:
+
+- Debt
+- Income
+- Health shocks
+
+---
+
+## Care Burden Score
+
+Measures unpaid care work using:
+
+- Children under five
+- Elderly dependents
+- Weekly caregiving hours
+
+---
+
+## Digital Capability Score
+
+Measures digital inclusion using:
+
+- Mobile money use
+- Digital literacy score
+
+---
+
+# 📊 SQL Analysis
+
+| Query | Analysis |
+|--------|----------|
+| Q1 | Health shocks vs vulnerability |
+| Q2 | Medical expenditure analysis |
+| Q3 | Care burden vs income |
+| Q4 | Care burden vs lending readiness |
+| Q5 | Mobile money analysis |
+| Q6 | Internet access analysis |
+| Q7 | Women's resilience index |
+| Q8 | Enumerator quality assessment |
+
+---
+
+# 🗂 Repository Structure
+
+```
 FemDigiNomics/
-├── FemDigiNomics.ipynb          # Complete Python data pipeline
-├── femisql.sql                   # Analytical SQL queries
-├── README.md                     # This file
-└── requirements.txt             # Python dependencies
-🗄️ Key Variables
-Primary Outcome Variable
-lending_readiness_score – Composite score (0-150) indicating creditworthiness
 
-Engineered Composite Indices
-Index	Components	Interpretation
-Vulnerability_Index	total_debt / total_income (×1.5 if health shock)	Higher = more financially vulnerable
-Care_Burden_Score	(children_under5 × 2) + (elderly_dependents × 1.5) + (caregiving_hours / 8)	Higher = greater care burden
-Digital_Capability_Score	mobile_money_use (5 if Yes) + digital_literacy_score	Higher = digitally empowered
-Key Predictor Variables
-Health: chronic_illness, lost_income_due_to_illness, household_medical_expenses
+│
+├── FemDigiNomics.ipynb
+├── femisql.sql
+├── Femi dashboard.pbix
+├── README.md
+├── FEMI final 1.PNG
+├── femi final 2.PNG
+└── femi final 3.PNG
+```
 
-Care: children_under5, elderly_dependents, caregiving_hours_week
+---
 
-Digital: mobile_money_use, internet_access, digital_literacy_score
+# 🖥 Technologies Used
 
-📊 SQL Queries Summary
-Query	Focus	Key Insight
-Q1	Health shocks vs vulnerability/lending	Health shocks compound debt and care burdens
-Q2	Medical expenditure impact	High medical costs = 72% higher vulnerability
-Q3	Care burden vs income/business	Very high care burden = 44% lower income
-Q4	Care burden vs lending readiness	58% less likely to be lending ready
-Q5	Mobile money vs savings/readiness	Higher income but no savings/readiness improvement
-Q6	Internet access vs business/literacy	Daily internet = 13.5% higher income
-Q7	Resilience Index vs lending	High resilience = 4.4× more likely lending ready
-Q8	Enumerator quality check	Framework for data quality monitoring
+- Python
+- Pandas
+- NumPy
+- MySQL
+- SQL
+- Power BI
+- Excel
+- Git
+- GitHub
+
+---
+
+# 🚀 How to Run
+
+1. Clone the repository.
+
+```
+git clone <repository-url>
+```
+
+2. Open the notebook.
+
+```
+FemDigiNomics.ipynb
+```
+
+3. Execute all cells.
+
+4. Run the SQL queries.
+
+```
+femisql.sql
+```
+
+5. Open the Power BI dashboard.
+
+```
+Femi dashboard.pbix
+```
+
+---
+
+# 📌 Key Outcomes
+
+✅ Built a complete end-to-end data analytics pipeline.
+
+✅ Engineered three composite indices to measure women's financial vulnerability.
+
+✅ Answered seven research questions using Python, SQL, and Power BI.
+
+✅ Designed an interactive Power BI dashboard for evidence-based decision-making.
+
+---
+
+# 👤 Author
+
+**Rodgers Oyondi Bosire**
+
+Bachelor of Science in Statistics
+
+Python • SQL • Power BI • Excel • Data Analytics
+
+GitHub Portfolio Project
